@@ -1,0 +1,9 @@
+mne==1.13.2
+pyriemann==0.12
+joblib
+matplotlib
+notebook
+numpy
+pandas
+scikit-learn
+scipy
